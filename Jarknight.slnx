@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Jarknight.Engine/Jarknight.Engine.csproj" />
+  <Project Path="Jarknight.Platform/Jarknight.Platform.csproj" />
+  <Project Path="Jarknight.Tests/Jarknight.Tests.csproj" />
+  <Project Path="SampleGame2D/SampleGame2D.csproj" />
+</Solution>
